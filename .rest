@@ -1,0 +1,31 @@
+GET http://localhost:3000/posts
+###
+
+GET http://localhost:3000/post/6
+###
+POST http://localhost:3000/post
+Content-Type: application/json
+
+{
+    "title": "title 1",
+    "description" : "description 1 for title 1"
+}
+###
+POST http://localhost:3000/post
+Content-Type: application/json
+
+{
+    "title": "title 2",
+    "description" : "description 2"
+}
+###
+PUT http://localhost:3000/post/66e8dbf019f13c56a0384ad5
+Content-Type: application/json
+
+
+{
+    "title": "title 2",
+    "description" : "description 2 for title 2"
+}
+###
+DELETE http://localhost:3000/post/66e8dc2bb9a5141eeeb422f8

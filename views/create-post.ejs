@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body background="https://img.freepik.com/free-vector/abstract-metallic-blue-decorative-background_52683-18179.jpg?w=1060&t=st=1726557142~exp=1726557742~hmac=faa6f31fd30034b01e2d48bc5e03959506f3dd7335dd58256f6be20c5566c78c" 
+    style="background-color: darkblue; height: 100vh; display: flex; justify-content: center; align-items: center; background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="card" style="width: 33vw;">
+        <div class="card-header">
+            <h5 class="card-title">Create Post</h5>
+        </div>
+        <form action="/post" method="POST">
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="title" class="form-label">Title</label>
+                    <input type="text" class="form-control" id="title" name="title" required>
+                </div>
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <br>
+                    <textarea class="form-control" name="description" id="description" cols="50" rows="10" required></textarea>
+                </div>
+            </div>
+            <div class="card-footer" style="text-align: right;">
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </form>
+    </div>
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+
+
+</html>

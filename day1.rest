@@ -1,0 +1,68 @@
+GET http://localhost:3000/users
+###
+
+GET http://localhost:3000/users/6
+###
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "name": "Joe",
+    "age" : 37
+}
+###
+PUT http://localhost:3000/users/66e7ffe62a7494e3ed3d5985
+Content-Type: application/json
+
+{
+    "name": "Jeff",
+    "age" : 20
+}
+###
+DELETE http://localhost:3000/users/66e7f8c9224aba7aa2285eee
+# GET http://localhost:3000/items
+# ###
+
+# GET http://localhost:3000/item/1
+# ###
+# POST http://localhost:3000/item
+# Content-Type: application/json
+
+# {
+#     "item_id": "60121524-SP-G01",
+#     "item_cat": "ARTS AND CRAFTS EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+#     "specification": "SIGN PEN, Extra Fine Tip, Black",
+#     "price_catalogue": 26.00
+# }
+# ###
+# POST http://localhost:3000/item
+# Content-Type: application/json
+
+# {
+#     "item_id": "60121524-SP-G02",
+#     "item_cat": "ARTS AND CRAFTS EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+#     "specification": "SIGN PEN, Extra Fine Tip, Blue",
+#     "price_catalogue": 26.00
+# }
+# ###
+# POST http://localhost:3000/item
+# Content-Type: application/json
+
+# {
+#     "item_id": "26111702-BT-A02",
+#     "item_cat": "BATTERIES AND CELLS AND ACCESSORIES",
+#     "specification": "BATTERY, dry cell, size AA",
+#     "price_catalogue": 21.84
+# }
+# ###
+# PUT http://localhost:3000/item/1
+# Content-Type: application/json
+
+# {
+#     "item_id"   : "12191601-AL-E03",
+#     "item_cat"  : "ALCOHOL OR ACETONE BASED ANTISEPTICS",
+#     "specification" : "ALCOHOL, Ethyl,  1 Gallon",
+#     "price_catalogue"   : 500.25
+# }
+# ###
+# DELETE http://localhost:3000/item/1

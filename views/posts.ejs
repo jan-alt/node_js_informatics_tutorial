@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body background="https://img.freepik.com/free-vector/dark-blue-technology-background-vector-with-futuristic-waves_53876-136344.jpg?w=1060&t=st=1726556984~exp=1726557584~hmac=e932a962b98d835eda613d7f882ba9e43fe0f43a63e86fe5136a8b04fd5e7cb5" 
+    style="background-color:darkblue; height: 100vh; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+
+    <div class="container" style="padding-top: 20px;">
+        <div class="row mb-4">
+            <div class="col text-center">
+                <a href="/create-post" class="btn btn-primary">Create Post</a>
+            </div>
+        </div>
+        <div class="row">
+            <% posts.forEach(post => { %>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card" style="height: 100%; width: 100%;">
+                        <div class="card-header">
+                            <h5 class="card-title"><%= post.title %></h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text" style="white-space: pre-line; max-height: 4.5em; overflow: hidden; text-overflow: ellipsis;" id="desc-<%= post._id %>"><%= post.description %></p>
+                            <a href="#" class="btn btn-link" onclick="toggleDescription('<%= post._id %>')">Read more</a>
+                        </div>
+                        <div class="card-footer" style="text-align: right;">
+                            <a href="/update-post/<%= post._id %>" class="btn btn-primary">Update</a>
+                            <form action="/post/<%= post._id %>?_method=DELETE" method="POST" style="display: inline;">
+                                <button type="submit" class="btn btn-danger">Delete</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+    </div>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleDescription(id) {
+            const desc = document.getElementById('desc-' + id);
+            const link = desc.nextElementSibling;
+            if (desc.style.maxHeight === 'none') {
+                desc.style.maxHeight = '4.5em';
+                link.innerText = 'Read more';
+            } else {
+                desc.style.maxHeight = 'none';
+                link.innerText = 'Read less';
+            }
+        }
+    </script>
+</body>
+
+
+
+</html>
